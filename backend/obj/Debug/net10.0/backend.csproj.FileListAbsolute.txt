@@ -37,3 +37,4 @@
 /Users/gopivinay/workspace/react/projects/todo/backend/bin/Debug/net10.0/SharpCompress.dll
 /Users/gopivinay/workspace/react/projects/todo/backend/bin/Debug/net10.0/Snappier.dll
 /Users/gopivinay/workspace/react/projects/todo/backend/bin/Debug/net10.0/ZstdSharp.dll
+/Users/gopivinay/workspace/react/projects/todo/backend/obj/Debug/net10.0/backend.sourcelink.json

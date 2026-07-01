@@ -7,9 +7,9 @@ public class Todo
 {
     [BsonId]
     [BsonRepresentation(BsonType.ObjectId)]
-    public String _id { get; set; } = String.Empty;
+    public String id { get; set; } = String.Empty;
     public String name { get; set; } = String.Empty ;
-    
+    public bool status { get; set; } = false;
     [BsonElement("user_id")]
     public int userid { get; set; }
 }
