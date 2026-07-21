@@ -4,8 +4,10 @@ export const getTodos = async () => {
 };
 
 export const toggleTodo = async (todoId) => {
-  const x = await fetch(
-    `http://localhost:5256/api/todo/toggle/todoId=${todoId}`,
-  );
+  console.log({ todoId });
+
+  const x = await fetch(`http://localhost:5256/api/todo/toggle/${todoId}`, {
+    method: "PATCH",
+  });
   console.log(await x.json());
 };

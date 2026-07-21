@@ -1,4 +1,12 @@
+using Amazon.DynamoDBv2;
+using backend.DbContext;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDbContext<TodoDbContext>(options =>
+    options.UseNpgsql(builder.Configuration.GetConnectionString("Postgres"))); 
+
 builder.Services.AddControllers();
 
 builder.Services.AddCors(options =>

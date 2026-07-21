@@ -13,10 +13,19 @@ const CreateHeader = () => {
 };
 
 const CreateTodo = (name, id, status) => {
+  console.log({ id });
+
   return (
     <div className="todo-class">
       <h1>{name}</h1>
-      <Checkbox onClick={() => toggleTodo(id)}> toggle</Checkbox>
+      {status ? (
+        <Checkbox onClick={() => toggleTodo(id)} checked>
+          {" "}
+          toggle
+        </Checkbox>
+      ) : (
+        <Checkbox onClick={() => toggleTodo(id)}> toggle</Checkbox>
+      )}
     </div>
   );
 };
@@ -31,8 +40,9 @@ const ListTodos = () => {
     };
     loadTodos();
   }, []);
+  console.log(todos);
 
-  return todos.map((todo) => CreateTodo(todo.name, todo._id, todo.status));
+  return todos.map((todo) => CreateTodo(todo.name, todo.id, todo.status));
 };
 
 function App() {
